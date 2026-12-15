@@ -1,0 +1,59 @@
+
+<resources>
+    <string name="app_name">El Ahorcado</string>
+
+    <string name="nav_jugar">Jugar</string>
+    <string name="nav_ajustes">Ajustes</string>
+
+    <string name="inicio_titulo">El Ahorcado</string>
+    <string name="inicio_nombre">Nombre del jugador</string>
+    <string name="inicio_nombre_error">El nombre no puede estar vacío</string>
+    <string name="inicio_categoria">Categoría</string>
+    <string name="inicio_dificultad">Dificultad</string>
+    <string name="inicio_jugar">Jugar</string>
+    <string name="cat_animales">Animales</string>
+    <string name="cat_informatica">Informática</string>
+    <string name="cat_deportes">Deportes</string>
+    <string name="dif_facil">Fácil</string>
+    <string name="dif_normal">Normal</string>
+    <string name="dif_dificil">Difícil</string>
+
+    <string name="juego_titulo">Partida</string>
+    <string name="juego_abandonar">Abandonar</string>
+    <string name="juego_probar">Probar</string>
+    <string name="juego_pista">Pista (−1 intento)</string>
+    <string name="juego_letra">Letra</string>
+    <string name="juego_letra_repetida">Letra ya probada</string>
+    <string name="juego_letras_usadas">Letras usadas: %1$s</string>
+    <string name="juego_intentos">Intentos restantes: %1$d</string>
+    <string name="juego_puntos">Puntos: %1$d</string>
+    <string name="juego_palabra_num">Palabra %1$d de %2$d</string>
+    <string name="juego_dialogo_titulo">¿Abandonar partida?</string>
+    <string name="juego_dialogo_texto">Perderás el progreso de esta partida.</string>
+    <string name="juego_dibujo">Dibujo del ahorcado, etapa %1$d de %2$d</string>
+    <string name="juego_acertaste">¡Palabra acertada!</string>
+    <string name="juego_fallaste">Te has quedado sin intentos</string>
+    <string name="juego_la_palabra_era">La palabra era: %1$s</string>
+    <string name="juego_siguiente">Siguiente palabra</string>
+    <string name="juego_ver_resultado">Ver resultado</string>
+    <string name="juego_si">Sí</string>
+    <string name="juego_no">No</string>
+
+    <string name="resultado_titulo">Resultado</string>
+    <string name="resultado_jugador">Jugador: %1$s</string>
+    <string name="resultado_puntuacion">Puntuación final: %1$d</string>
+    <string name="resultado_resumen">Resumen de palabras</string>
+    <string name="resultado_acertada">Acertada</string>
+    <string name="resultado_fallada">Fallada</string>
+    <string name="resultado_compartir">Compartir</string>
+    <string name="resultado_compartir_texto">¡%1$s ha conseguido %2$d puntos en El Ahorcado!</string>
+    <string name="resultado_compartir_titulo">Compartir resultado</string>
+    <string name="resultado_volver">Volver a jugar</string>
+
+    <string name="ajustes_titulo">Ajustes</string>
+    <string name="ajustes_tema_oscuro">Tema oscuro</string>
+    <string name="ajustes_palabras">Palabras por partida</string>
+    <string name="ajustes_palabras_opcion">%1$d palabras</string>
+    <string name="ajustes_pistas">Activar pistas</string>
+    <string name="ajustes_mostrar_categoria">Mostrar categoría durante la partida</string>
+</resources>
